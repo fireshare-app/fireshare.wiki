@@ -1,0 +1,23 @@
+Configuring Fireshare is done through both Environment Variables and a generated Config.json file. Configurations that require the application to restart in order to take effect are done through Environment Variables. Where is configurations that can be changed on the fly are done so via a `config.json` file. 
+
+### `ENV VARIABLE`
+
+|      Environment Variables      	| Default Value 	|                                                                               	|
+|:-------------------------------:	|:-------------:	|-------------------------------------------------------------------------------	|
+|        **ADMIN_PASSWORD**       	|      admin    	| The password used to log into the admin account.                              	|
+|          **SECRET_KEY**         	|       	        | The secret used to generate your session cookies.                             	|
+| **MINUTES_BETWEEN_VIDEO_SCANS** 	|       5       	| The time in minutes Fireshare waits before running the scheduled video scans. 	|
+
+### `config.json`
+The `config.json` is located at your volume map for the **/data** directory. _Changing these values does not require an application restart._
+
+```
+"app_config": {
+  "video_defaults": {
+    "private": true <--------------# Default newly scanned videos to private
+  },
+},
+"ui_config": {
+  "shareable_link_domain": "" <----# Override the domain used when copying links
+}
+```
