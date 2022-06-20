@@ -2,7 +2,7 @@ Configuring Fireshare is done through both Environment Variables and a generated
 
 ### `ENV VARIABLE`
 
-|      Environment Variables      	| Default Value 	|                                                                               	|
+|      VARIABLE      	| Default 	|                                                                               	|
 |:-------------------------------:	|:-------------:	|-------------------------------------------------------------------------------	|
 |        **ADMIN_PASSWORD**       	|      admin    	| The password used to log into the admin account.                              	|
 |          **SECRET_KEY**         	|       	        | The secret used to generate your session cookies.                             	|
