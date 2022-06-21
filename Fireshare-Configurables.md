@@ -11,6 +11,8 @@ Configuring Fireshare is done through both Environment Variables and a generated
 ### `config.json`
 The `config.json` is located at your volume map for the **/data** directory. _Changing these values does not require an application restart._
 
+**This config.json file can also be edited from the Settings page in the web application.**
+
 ```
 "app_config": {
   "video_defaults": {
