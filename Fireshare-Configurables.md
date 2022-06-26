@@ -16,10 +16,15 @@ The `config.json` is located at your volume map for the **/data** directory. _Ch
 ```
 "app_config": {
   "video_defaults": {
-    "private": true <--------------# Default newly scanned videos to private
+    "private": true <-------------------------------# Default newly scanned videos to private
   },
+  "allow_public_upload": false, <-------------------# Enable / Disable the url endpoint for public video uploads
+  "public_upload_folder_name": "public uploads", <--# The folder that Fireshare will create or use to store public uploads
+  "admin_upload_folder_name": "uploads" <-----------# The folder that Fireshare will create or use to store admin uploads
 },
 "ui_config": {
   "shareable_link_domain": "" <----# Override the domain used when copying links
+  "show_public_upload": false, <---# Display the upload card ui element on the public videos page
+  "show_admin_upload": true, <-----# Display the upload card ui element on the admin only page (My Videos)
 }
 ```
