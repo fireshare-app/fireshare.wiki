@@ -4,9 +4,12 @@ Configuring Fireshare is done through both Environment Variables and a generated
 
 |      VARIABLE      	| Default 	|                                                                               	|
 |:-------------------------------:	|:-------------:	|-------------------------------------------------------------------------------	|
+|        **ADMIN_USERNAME**       	|      admin    	| The username used to log into the admin account.                              	|
 |        **ADMIN_PASSWORD**       	|      admin    	| The password used to log into the admin account.                              	|
 |          **SECRET_KEY**         	|       	        | The secret used to generate your session cookies.                             	|
 | **MINUTES_BETWEEN_VIDEO_SCANS** 	|       5       	| The time in minutes Fireshare waits before running the scheduled video scans. 	|
+| **PUID** 	|       1000       	| The user id that the docker user should use. 	|
+| **PGID** 	|       1000       	| The group id that the docker user should use. 	|
 
 ### `config.json`
 The `config.json` is located at your volume map for the **/data** directory. _Changing these values does not require an application restart._
