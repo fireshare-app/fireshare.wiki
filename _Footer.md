@@ -6,5 +6,6 @@ __________
 - [ ] RSS feed
 - [ ] Built in Handbrake (executed manually)
 - [ ] Multi-Select / Select All for public/private visibility
+- [ ] Improved folder creation/viewing options
 __________
 
