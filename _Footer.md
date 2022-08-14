@@ -7,5 +7,7 @@ __________
 - [ ] Built in Handbrake (executed manually)
 - [ ] Multi-Select / Select All for public/private visibility
 - [ ] Improved folder creation/viewing options
+- [ ] Configurable Max Upload Size
+- [ ] New Version Available notification
 __________
 
