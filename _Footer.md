@@ -9,5 +9,6 @@ __________
 - [ ] Improved folder creation/viewing options
 - [ ] Configurable Max Upload Size
 - [ ] New Version Available notification
+- [ ] General Use video upload endpoint for tools like ShareX
 __________
 
