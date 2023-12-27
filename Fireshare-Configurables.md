@@ -8,6 +8,7 @@ Configuring Fireshare is done through both Environment Variables and a generated
 |        **ADMIN_PASSWORD**       	|      admin    	| The password used to log into the admin account.                              	|
 |          **SECRET_KEY**         	|       	        | The secret used to generate your session cookies.                             	|
 | **MINUTES_BETWEEN_VIDEO_SCANS** 	|       5       	| The time in minutes Fireshare waits before running the scheduled video scans. 	|
+| **THUMBNAIL_VIDEO_LOCATION**          |       0               | The location video thumbnails are generated. A value between 0-100 where 50 would be the frame in the middle of the video file and 0 would be the first frame of the video.  |
 | **PUID** 	|       1000       	| The user id that the docker user should use. 	|
 | **PGID** 	|       1000       	| The group id that the docker user should use. 	|
 
