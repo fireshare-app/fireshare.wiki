@@ -28,8 +28,11 @@ The `config.json` is located at your volume map for the **/data** directory. _Ch
   "admin_upload_folder_name": "uploads" <-----------# The folder that Fireshare will create or use to store admin uploads
 },
 "ui_config": {
-  "shareable_link_domain": "" <----# Override the domain used when copying links
+  "shareable_link_domain": "" <----# Override the domain used when copying links / Discord Webhooks
   "show_public_upload": false, <---# Display the upload card ui element on the public videos page
   "show_admin_upload": true, <-----# Display the upload card ui element on the admin only page (My Videos)
+},
+"integrations": {
+  "discord_webhook_url": "", <-----# Allows Fireshare to post newly scanned in videos to Discord
 }
 ```
